@@ -1,0 +1,8 @@
+Python Programming:
+A beginner-friendly course covering variables, loops, functions, and projects.
+
+Web Development:
+Learn HTML, CSS, JavaScript, and build responsive websites.
+
+Artificial Intelligence:
+Machine learning basics, datasets, training models, and AI applications.
